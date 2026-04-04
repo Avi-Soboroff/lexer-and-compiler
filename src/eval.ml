@@ -6,7 +6,11 @@ exception DeclareError of string
 exception DivByZeroError
 
 (*
-THIS FILE IS FOR STUDENT TESTING PURPOSES ONLY.
+THIS FILE IS FOR STUDENT TESTING PURPOSES ONLY
+and
+IS NOT NEEDED for student testing - it is only
+here if you wish to make the tests closer to
+property-based than they are by default.
 
 YOU DO NOT NEED TO TOUCH IT UNLESS YOU WISH TO
 MAKE USE OF assert_sm_matches_eval's ABILITY TO
@@ -25,7 +29,7 @@ let rec eval_expr env expr = failwith "copy me over from project 3 WITH CHANGES 
 and eval_stmt env expr = failwith "copy me over from project 3 WITH CHANGES for testing"
 
 (* 
-btw one of several changes that need to happen:
+One of several changes that need to happen:
 
 anything that used to match on
 | Multi(Fun(rt, nm, params, body), rest) -> 
