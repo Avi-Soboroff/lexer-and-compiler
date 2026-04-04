@@ -1,0 +1,16 @@
+(library
+ (name P4)
+ (modules smallCTypes utils lexer parser eval typecheck stackmachine stackmachine_utils)
+ (preprocess
+  (pps ppx_jane ppx_deriving.show)))
+
+(ocamllex
+ (modules lexer))
+
+(menhir
+ (modules parser))
+
+(env
+ (dev
+  (flags
+   (:standard -w -11-12-20-26-31-32-33-56-60-27-39))))

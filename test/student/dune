@@ -1,0 +1,4 @@
+(test
+ (name student)
+ (modules student test_tc test_stack)
+ (libraries P4 testUtils alcotest))
